@@ -19,26 +19,41 @@
             <img class="imagem_fundo_geral" src="./img/foto-fundo.jpg" alt="Foto Natureza">
             <div class="row">
                 <div class="col-4 p-5">
-                    <div class="glass-card py-4">
-                        <h1 class="text-white text-center" id="nomeCidade"></h1>
+                    <div class="glass-card p-4 informacoes_temperaturas">
+                        <h2 class="text-white mb-3" id="textoTemperatura"></h2>
+                        <label class="form-label text-white fs-4" id="temperaturaMax"></label>
+                        <label class="form-label text-white fs-4" id="temperaturaMin"></label>
+                        <label class="form-label text-white fs-4" id="umidade"></label>
+                        <label class="form-label text-white fs-4" id="ventania"></label>
                     </div>
                 </div>
                 <div class="col-8 p-5">
                     <div class="row w-100 justify-content-end ">
                         <div class="glass-card-informacoes py-4">
                             <div class="div_perquisar">
-                                <h2 class="text-white text-center">Temperatura de Hoje</h2>
                                 <div class="mb-3 w-50 input-group justify-content-end">
                                     <input type="text" class="form-control inputPesquisa" placeholder="Pesquisar Cidade"
-                                        aria-label="Pesquisar Cidade" aria-describedby="botaoEnviar" id="pesquisarCidade">
+                                        aria-label="Pesquisar Cidade" aria-describedby="botaoEnviar"
+                                        id="pesquisarCidade">
                                     <button class="btn btn-outline-success" type="button"
                                         id="botaoEnviar">Procurar</button>
                                 </div>
                             </div>
-                        </div>
 
+                            <div class="informacoes_tempo">
+                                <h1 class="grau_atual" id="grau_dia"></h1>
+                                <div class="informacoes_local">
+                                    <h1 class="text-white text-center" id="nomeCidade"></h1>
+                                    <label class="dia_hora" id="data_atual"></label>
+                                </div>
+                            </div>
+                            <div class="container_cards_dias">
+                            </div>
+                        </div>
                     </div>
                 </div>
+
+
             </div>
         </div>
     </section>
